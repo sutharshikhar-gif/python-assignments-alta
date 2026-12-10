@@ -11,6 +11,6 @@ print("5 multiples ")
 for k in range (1,6):
     n=k*a
     print(n)
-print(" reverse")
+print("reverse")
 for l in range(b,a-1,-1):
     print(l)
